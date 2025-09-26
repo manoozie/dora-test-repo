@@ -11,3 +11,11 @@ const greeting = () => {
 greeting();
 
 module.exports = { greeting };
+
+// Add logging functionality
+const log = (msg) => {
+    const timestamp = new Date().toISOString();
+    console.log(`[${timestamp}] ${msg}`);
+};
+
+log('Application started with logging');
