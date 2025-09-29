@@ -2,9 +2,9 @@
 // This app demonstrates a simple service that can be "deployed"
 
 const greeting = () => {
-    console.log('Hello from DORA Test App!');
-    console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
-    console.log(`Version: 1.0.0`);
+    console.error('Hello from DORA Test App!');
+    console.error(`Environment: ${process.env.NODE_ENV || 'development'}`);
+    console.error(`Version: 1.0.0`);
 };
 
 // Run the app
@@ -15,7 +15,7 @@ module.exports = { greeting };
 // Add logging functionality
 const log = (msg) => {
     const timestamp = new Date().toISOString();
-    console.log(`[${timestamp}] ${msg}`);
+    console.error(`[${timestamp}] ${msg}`);
 };
 
 log('Application started with logging');
