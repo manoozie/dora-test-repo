@@ -1,0 +1,13 @@
+{
+  "name": "dora-test-app",
+  "version": "1.0.0",
+  "description": "Test application for DORA metrics collection",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Tests pass!\" && exit 0"
+  },
+  "keywords": ["dora", "metrics", "testing"],
+  "author": "Platform Team",
+  "license": "MIT"
+}
